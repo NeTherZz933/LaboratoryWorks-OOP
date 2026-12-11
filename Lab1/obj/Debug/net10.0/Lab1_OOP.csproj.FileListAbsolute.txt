@@ -1,0 +1,15 @@
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\bin\Debug\net10.0\Lab1_OOP.exe
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\bin\Debug\net10.0\Lab1_OOP.deps.json
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\bin\Debug\net10.0\Lab1_OOP.runtimeconfig.json
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\bin\Debug\net10.0\Lab1_OOP.dll
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\bin\Debug\net10.0\Lab1_OOP.pdb
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.AssemblyInfoInputs.cache
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.AssemblyInfo.cs
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.csproj.CoreCompileInputs.cache
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.dll
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\refint\Lab1_OOP.dll
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.pdb
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.genruntimeconfig.cache
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\ref\Lab1_OOP.dll
+C:\Users\Timofey\source\repos\Lab1_OOP\Lab1_OOP\obj\Debug\net10.0\Lab1_OOP.csproj.Up2Date
